@@ -1,0 +1,11 @@
+{
+	"id": "microblog-note",
+	"name": "Micro.blog Note",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Create a Micro.blog note from the current file.",
+	"author": "David Blue",
+	"authorUrl": "https://david.blue",
+	"fundingUrl": "https://micro.blog/davidblue",
+	"isDesktopOnly": false
+}
